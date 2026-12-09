@@ -226,4 +226,10 @@ footer p {
         height: 600px;
     }
 }
-
+.flowchart-preview {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+}
